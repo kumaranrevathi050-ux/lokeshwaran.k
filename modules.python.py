@@ -86,7 +86,7 @@ import winsound
 #simple beep sound
 winsound.Beep(1500,1000)
 
-'''
+
 #PYwhatkit
 #pip install pywhatkit
 import pyehatkit
@@ -114,7 +114,7 @@ img=image.open('python_image.png')
 resized=img.resize((250,150))
 resized.save('resized_image.png')
 print('image resized successfully')
-'''
+
 
 
 
