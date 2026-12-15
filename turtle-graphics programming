@@ -1,0 +1,20 @@
+import turtle
+screen=turtle.Screen()
+screen.title("python turtle graphics")
+screen.bgcolor("black")
+pen=turtle.Turtle()
+pen.speed(5)
+pen.pensize(3)
+colors=["red","blue","yellow","green","orange"]
+for  color in colors:
+    pen.color(color)
+    for i in range(4):
+        pen.forward(100)
+        pen.right(90)
+    pen.right(72)
+pen.penup()
+pen.goto(0,-150)
+pen.pendown()
+pen.color("white")
+pen.circle(50)
+turtle.done()
