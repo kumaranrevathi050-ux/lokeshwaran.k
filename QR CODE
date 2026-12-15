@@ -1,0 +1,6 @@
+import qrcode
+data="https://play.google.com/store/apps/details?id=com.garena.game.ffi&hl=en-US&pli=1"
+qr=qrcode.make(data)
+qr.save("o9.png")
+qr.show()
+print("qrcode generated successfully")
