@@ -1,0 +1,16 @@
+import pandas as pd
+data={"name":["loki","arun","kumar","divya"],"python":[85,90,98,95],"java":[80,85,70,90],"sql":[75,95,60,85]}
+df=pd.DataFrame(data)
+print("STUDENT MARKS")
+print(df)
+df["Total"]=df[["python","java","sql"]].sum(axis=1)
+df["average"]=df[["python","java","sql"]].mean(axis=1)
+print("\nSTUDENT RESULT")
+print(df)
+topper=df.loc[df["Total"].idxmax()]
+print("\n TOPPER DETAIL")
+print(topper)
+print("\nSTUDENT ABOUT 80 AVERAGE")
+print(df[df["average"]>80])
+df.to_csv("student_marks.csv",index=False)
+print("ncvs file created successfully")
