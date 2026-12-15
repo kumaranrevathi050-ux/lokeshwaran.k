@@ -1,0 +1,13 @@
+from flask import Flask
+app=Flask(__name__)
+@app.route("/")
+def home():
+    return """<h1>Welcome to  Python Utility Hub</h1><h2>Flask Web Application</h2><p>My  first Python web application!</p>"""
+@app.route("/student")
+def student():
+    return """<h1>Student information</h1><p>Name:Loki</p><p>Course:python full stack</p>"""
+@app.route("/about")
+def about():
+    return "<h1>About Python Utility Hub</h1>"
+if __name__=="__main__":
+    app.run(debug=True)
