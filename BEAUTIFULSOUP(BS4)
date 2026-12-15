@@ -1,0 +1,9 @@
+from bs4 import BeautifulSoup
+file=open("code.html","r")
+html_code=file.read()
+soup=BeautifulSoup(html_code,"html.parser")
+print("title:",soup.title.text)
+print("heading:",soup.h1.text)
+paragraph=soup.find_all('p')
+for p in paragraph:
+    print("paragraph:",p.text)
