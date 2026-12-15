@@ -1,0 +1,10 @@
+import pyttsx3
+e=pyttsx3.init()
+e.setProperty("rate",10)
+e.setProperty("volume",1.0)
+voice=e.getProperty("voice")
+print("available voice:",len(voice))
+e.say(" hi")
+e.say("this is text to speech conversion")
+e.runAndWait()
+print("speech completed")
