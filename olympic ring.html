@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         div{ 
+            width: 100px;
+            height: 100px;
+            /* background-color: blue; */
+            border-radius: 50%;
+             position: relative;
+        }
+        #bl,#bk,#r,#y,#g{
+            width: 100px;
+            height: 100px;
+
+        }
+        #bl{
+            border: 5px  solid blue;
+            z-index: 4;
+        }
+        #bk{
+            border: 5px solid black;
+            margin-left: 115px;
+            margin-top:-107px;
+            z-index: 2;
+        }
+        #r{
+            border: 5px solid red;
+            margin-left: 230px;
+            margin-top:-107px;
+            z-index: 3;
+        }
+        #y{
+            border: 5px solid yellow;
+            margin-left: 55px;
+            margin-top:-50px;
+            z-index: 3;
+        }
+        #g{
+            border: 5px solid green;
+            margin-left: 175px;
+            margin-top:-110px;
+            z-index: 2;
+        }
+
+    </style>
+</head>
+<body>
+    <div>blue,black,red,yellow,green</div>
+    <div id="bl"></div>
+    <div id="bk"></div>
+    <div id="r"></div>
+    <div id="y"></div>
+    <div id="g"></div>
+</body>
+</html>
